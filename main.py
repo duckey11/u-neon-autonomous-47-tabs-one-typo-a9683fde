@@ -10,7 +10,7 @@ import os
 LINE = (
     "I opened 47 tabs to fix one typo because tab 41 is a 2009 forum "
     "thread insisting 'teh' is correct, and I refuse to lose an "
-    "argument to a dead website."
+    "argument to a website that died in 2011."
 )
 
 
